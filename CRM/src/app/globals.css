@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+/* COSMOS CRM — светлая дизайн-система. Акцентный cyan используется точечно: действия и ключевые показатели. */
+:root {
+  --bg: #f7f8fa;
+  --surface: #ffffff;
+  --surface-2: #f1f3f6;
+  --text: #0d1116;
+  --muted: #5a6370;
+  --border: #c6ccd5;
+  --border-strong: #a3abb7;
+  --accent: #0e7490;
+  --accent-hover: #0c6179;
+  --accent-bright: #06b6d4;
+  --accent-soft: #e6f6fa;
+  --success: #15803d;
+  --success-soft: #e8f6ee;
+  --warning: #b45309;
+  --warning-soft: #fdf1e1;
+  --danger: #b91c1c;
+  --danger-soft: #fdecec;
+  --info-soft: #e6f6fa;
+  --on-accent: #ffffff;
+  --grid: #dde1e7;
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.06), 0 1px 1px rgba(16, 24, 40, 0.03);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface2: var(--surface-2);
+  --color-ink: var(--text);
+  --color-muted: var(--muted);
+  --color-line: var(--border);
+  --color-line2: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-onaccent: var(--on-accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-bright: var(--accent-bright);
+  --color-accent-soft: var(--accent-soft);
+  --color-ok: var(--success);
+  --color-ok-soft: var(--success-soft);
+  --color-warn: var(--warning);
+  --color-warn-soft: var(--warning-soft);
+  --color-bad: var(--danger);
+  --color-bad-soft: var(--danger-soft);
+  --font-sans: "Inter Variable", Inter, "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --radius-card: 10px;
+  --radius-control: 8px;
+}
+
+html { color-scheme: light; }
+
+/* Тёмная тема: включается переключателем в шапке (атрибут data-theme на <html>) */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0e1217;
+  --surface: #161b22;
+  --surface-2: #1e252e;
+  --text: #f3f6f9;
+  --muted: #a6b1bd;
+  --border: #2d3640;
+  --border-strong: #46515e;
+  --accent: #22b8d6;
+  --accent-hover: #4fcae4;
+  --accent-bright: #22d3ee;
+  --accent-soft: #10303a;
+  --on-accent: #04202a;
+  --success: #4ade80;
+  --success-soft: #11291c;
+  --warning: #fbbf24;
+  --warning-soft: #2e2410;
+  --danger: #f87171;
+  --danger-soft: #331819;
+  --info-soft: #10303a;
+  --grid: #232b35;
+  --shadow: none;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "cv11", "ss01";
+}
+
+:focus-visible { outline: 2px solid var(--accent-bright); outline-offset: 2px; }
+
+/* Анимации: короткие, одноразовые, отключаются при prefers-reduced-motion */
+@keyframes fade-up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pop-in { from { opacity: 0; transform: translateY(-4px) scale(0.98); } to { opacity: 1; transform: none; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.page-enter { animation: fade-up 220ms var(--ease) both; }
+.row-enter { animation: fade-up 200ms var(--ease) both; }
+.pop-enter { animation: pop-in 160ms var(--ease) both; }
+.spinner { animation: spin 700ms linear infinite; }
+
+dialog.modal { border: 1px solid var(--border); border-radius: 12px; padding: 0; max-width: min(92vw, 440px); width: 100%; background: var(--surface); color: var(--text); margin: auto; }
+dialog.modal[open] { animation: pop-in 180ms var(--ease) both; }
+dialog.modal::backdrop { background: rgba(32, 36, 43, 0.4); animation: fade-in 180ms ease both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .spinner { animation: none; }
+}
+
+/* Таблицы данных */
+.tbl { width: 100%; border-collapse: collapse; }
+.tbl th { text-align: left; font-weight: 500; font-size: 12px; color: var(--muted); padding: 10px 14px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.tbl td { padding: 11px 14px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.tbl tbody tr:last-child td { border-bottom: 0; }
+.tbl tbody tr { transition: background-color 150ms ease; }
+.tbl tbody tr:hover { background: var(--surface-2); }
+.num { font-variant-numeric: tabular-nums; }
+
+/* Чекбоксы и полосы прокрутки в стиле интерфейса (и в светлой, и в тёмной теме) */
+input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: none;
+  display: inline-grid;
+  place-content: center;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 5px;
+  background: var(--surface);
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+input[type="checkbox"]:hover { border-color: var(--accent); }
+input[type="checkbox"]::before {
+  content: "";
+  width: 9px;
+  height: 5px;
+  border-left: 2px solid var(--on-accent);
+  border-bottom: 2px solid var(--on-accent);
+  transform: rotate(-45deg) translate(1px, -1px) scale(0);
+  transition: transform 120ms ease;
+}
+input[type="checkbox"]:checked { background: var(--accent); border-color: var(--accent); }
+input[type="checkbox"]:checked::before { transform: rotate(-45deg) translate(1px, -1px) scale(1); }
+input[type="checkbox"]:disabled { opacity: 0.5; cursor: not-allowed; }
+
+* { scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 8px; border: 2px solid transparent; background-clip: content-box; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); background-clip: content-box; }
+::-webkit-scrollbar-corner { background: transparent; }
+
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Защита от горизонтальной прокрутки на телефонах: колонки сеток не растягиваются под длинный текст и графики */
+@layer base {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .grid > * { min-width: 0; }
+  html, body { overflow-x: clip; }
+}

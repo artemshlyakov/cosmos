@@ -1,0 +1,9 @@
+{
+  "name": "cosmos-workspace",
+  "private": true,
+  "scripts": {
+    "site": "node scripts/serve-site.mjs",
+    "crm": "node scripts/start-crm.mjs",
+    "preview:account": "node scripts/prepare-preview.mjs"
+  }
+}

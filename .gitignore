@@ -1,0 +1,28 @@
+# Dependencies and generated builds
+**/node_modules/
+**/.next/
+**/*.tsbuildinfo
+**/next-env.d.ts
+**/backups/
+**/*.log
+
+# Private data, credentials and local preview state
+**/data/
+.preview/
+**/.env*
+!**/.env.example
+**/*.db
+**/*.db-*
+**/*.sqlite*
+**/*.pem
+**/*.key
+
+# Agent settings and private infrastructure notes
+**/.claude/
+**/CLAUDE.md
+
+# Redundant archives and editor backups (original ZIP stays untouched)
+**/*.zip
+**/*.before-*
+.DS_Store
+Thumbs.db

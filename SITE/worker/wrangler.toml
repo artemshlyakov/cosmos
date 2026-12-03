@@ -1,0 +1,12 @@
+name = "cosmos-leads"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+# домен(ы) сайта через запятую; пока сайт не выложен, можно оставить *
+ALLOW_ORIGIN = "*"
+
+# после `wrangler kv namespace create SUBS` вставьте выданный id
+[[kv_namespaces]]
+binding = "SUBS"
+id = "PASTE_KV_ID_HERE"

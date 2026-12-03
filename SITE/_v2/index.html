@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COSMOS — автомойка и детейлинг</title>
+<meta name="description" content="COSMOS — профессиональная мойка и уход за вашим автомобилем. Онлайн-запись и расчёт стоимости.">
+<link rel="icon" href="img/logo.png">
+<meta name="theme-color" content="#050f18">
+<meta property="og:title" content="COSMOS — автомойка и детейлинг">
+<meta property="og:description" content="Профессиональная мойка и уход за вашим автомобилем. Онлайн-запись и расчёт стоимости.">
+<meta property="og:image" content="img/bg.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.500-3 8-7 10-4-2-7-5.500-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.700 5.600 6.100.8-4.500 4.200 1.100 6.100L12 16.800 6.600 19.700l1.100-6.100L3.200 9.400l6.100-.8z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="logo-car" viewBox="0 0 120 40"><path d="M8 28c0-5 4-6 10-7l10-9c3-3 7-4 12-4h22c6 0 10 2 14 6l8 6c8 1 12 3 12 8"/><path d="M24 22h56M32 12l-6 10M62 8l6 14"/><circle cx="32" cy="30" r="4"/><circle cx="88" cy="30" r="4"/></symbol>
+  </defs>
+</svg>
+
+<header class="top" id="top">
+  <div class="top-in">
+    <a class="brand" href="#top" aria-label="COSMOS автомойка">
+      <svg class="brand-car"><use href="#logo-car"/></svg>
+      <span class="brand-name">COSMOS</span>
+    </a>
+    <nav class="menu" aria-label="Разделы">
+      <a href="#prices">Услуги и цены</a>
+      <a href="#calc">Калькулятор</a>
+      <a href="#visit">Как проходит визит</a>
+      <a href="#plans">Абонементы</a>
+      <a href="#booking">Запись</a>
+    </nav>
+    <a class="top-phone" href="tel:+79005552727">+7 (900) 555-27-27</a>
+    <a class="btn btn-sm" href="#booking">Записаться</a>
+    <button class="burger" aria-label="Меню" aria-expanded="false" aria-controls="drawer"><i></i><i></i></button>
+  </div>
+</header>
+<nav class="drawer" id="drawer" aria-label="Меню">
+  <a href="#prices">Услуги и цены</a><a href="#calc">Калькулятор</a><a href="#visit">Как проходит визит</a><a href="#plans">Абонементы</a><a href="#booking">Запись</a>
+  <a class="btn" href="#booking">Записаться</a>
+  <a class="drawer-phone" href="tel:+79005552727">+7 (900) 555-27-27</a>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Автомойка и детейлинг <span>COSMOS</span></h1>
+      <p class="hero-lead">Профессиональная мойка и уход за вашим автомобилем. Закрытый бокс, мойка без щёток, фото каждого этапа в мессенджер.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#booking">Записаться <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#calc">Рассчитать стоимость</a>
+      </div>
+      <dl class="hero-facts">
+        <div><dt>Адрес</dt><dd>Промышленный проезд, 12, бокс 3</dd></div>
+        <div><dt>Часы работы</dt><dd>Ежедневно 9:00–22:00</dd></div>
+      </dl>
+    </div>
+    <div class="hero-pic" role="img" aria-label="Чёрный спорткар в пене">
+      <img class="hero-car" src="img/car.png" alt="" width="1536" height="1024">
+    </div>
+  </section>
+
+  <section class="perks-bar">
+    <ul class="wrap perks">
+      <li><span class="ring"><svg><use href="#i-shield"/></svg></span><b>Современное оборудование</b></li>
+      <li><span class="ring"><svg><use href="#i-drop"/></svg></span><b>Безопасная химия</b></li>
+      <li><span class="ring"><svg><use href="#i-star"/></svg></span><b>Опытные специалисты</b></li>
+      <li><span class="ring"><svg><use href="#i-clock"/></svg></span><b>Гарантия качества</b></li>
+    </ul>
+  </section>
+
+  <!-- SERVICES + PRICES -->
+  <section class="sec" id="prices">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Услуги и цены</h2>
+        <p>Цены указаны для седана. Для кроссовера считаем ×1,2, для внедорожника ×1,4. Цену фиксируем после осмотра машины, в процессе работы она не меняется.</p>
+      </div>
+      <ul class="svc-grid">
+        <li><a class="svc" href="#booking" data-svc="Мойка кузова"><img src="img/s01.jpg" alt="" width="436" height="436" loading="lazy"><div class="svc-body"><h3>Мойка кузова</h3><p>Комплексная мойка · 60 мин</p><b>от 1 500 ₽</b></div></a></li>
+        <li><a class="svc" href="#booking" data-svc="Химчистка салона"><img src="img/s02.jpg" alt="" width="436" height="436" loading="lazy"><div class="svc-body"><h3>Химчистка салона</h3><p>2–4 ч</p><b>от 4 500 ₽</b></div></a></li>
+        <li><a class="svc" href="#booking" data-svc="Полировка кузова"><img src="img/s03.jpg" alt="" width="436" height="436" loading="lazy"><div class="svc-body"><h3>Полировка кузова</h3><p>4–6 ч</p><b>от 6 900 ₽</b></div></a></li>
+        <li><a class="svc" href="#booking" data-svc="Керамическое покрытие"><img src="img/s04.jpg" alt="" width="436" height="436" loading="lazy"><div class="svc-body"><h3>Керамическое покрытие</h3><p>3–6 ч</p><b>от 8 900 ₽</b></div></a></li>
+        <li><a class="svc" href="#booking" data-svc="Чистка дисков"><img src="img/s05.jpg" alt="" width="436" height="436" loading="lazy"><div class="svc-body"><h3>Чистка дисков</h3><p>1–2 ч</p><b>от 2 000 ₽</b></div></a></li>
+        <li><a class="svc" href="#booking" data-svc="Тонировка стёкол"><img src="img/s06.jpg" alt="" width="436" height="436" loading="lazy"><div class="svc-body"><h3>Тонировка стёкол</h3><p>3 ч</p><b>от 5 500 ₽</b></div></a></li>
+        <li><a class="svc" href="#booking" data-svc="Мойка двигателя"><img src="img/s07.jpg" alt="" width="436" height="436" loading="lazy"><div class="svc-body"><h3>Мойка двигателя</h3><p>1 ч</p><b>от 2 000 ₽</b></div></a></li>
+        <li><a class="svc" href="#booking" data-svc="Бронирование плёнкой"><img src="img/s08.jpg" alt="" width="436" height="436" loading="lazy"><div class="svc-body"><h3>Бронирование плёнкой</h3><p>2 дня</p><b>от 32 500 ₽</b></div></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CALC -->
+  <section class="sec sec-alt" id="calc">
+    <div class="wrap">
+      <div class="sec-head"><h2>Калькулятор</h2><p>Выберите класс автомобиля и нужные услуги. Итог и срок работ считаются сразу.</p></div>
+      <div class="calc-box">
+        <div class="calc-main">
+          <p class="lbl">Класс автомобиля</p>
+          <div class="seg" id="cls">
+            <button type="button" class="on" data-k="1"><b>Седан</b><small>хэтчбек, купе · ×1</small></button>
+            <button type="button" data-k="1.2"><b>Кроссовер</b><small>компактный SUV · ×1,2</small></button>
+            <button type="button" data-k="1.4"><b>Внедорожник</b><small>минивэн, пикап · ×1,4</small></button>
+          </div>
+          <p class="lbl">Услуги</p>
+          <div class="opts" id="opts"></div>
+        </div>
+        <aside class="calc-sum">
+          <p class="lbl">Итого</p>
+          <p class="total" id="total">0 ₽</p>
+          <dl><dt>Услуг выбрано</dt><dd id="cnt">0</dd><dt>Срок работ</dt><dd id="hrs">—</dd></dl>
+          <a class="btn" href="#booking" id="toBook">Записаться с набором <svg><use href="#i-arrow"/></svg></a>
+          <p class="note">Цену фиксируем после осмотра машины, в процессе работы она не меняется.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="sec" id="visit">
+    <div class="wrap">
+      <div class="sec-head"><h2>Как проходит визит</h2><p>Мастер присылает фото с каждого этапа в мессенджер, поэтому вы видите, где сейчас машина.</p></div>
+      <ol class="step-list">
+        <li><i>1</i><h3>Приёмка</h3><p>Осматриваем под лампами, замеряем толщину лака, фотографируем дефекты.</p></li>
+        <li><i>2</i><h3>Мойка</h3><p>Щелочная и кислотная пена, очистка глиной. Щётки и губки не используем.</p></li>
+        <li><i>3</i><h3>Коррекция</h3><p>Полируем по зонам и после каждого шага проверяем глянец прибором.</p></li>
+        <li><i>4</i><h3>Защита</h3><p>Керамика или плёнка, сушка инфракрасными лампами в закрытом боксе.</p></li>
+        <li><i>5</i><h3>Выдача</h3><p>Показываем результат, отдаём паспорт покрытия и памятку по уходу.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section class="sec sec-alt" id="plans">
+    <div class="wrap">
+      <div class="sec-head"><h2>Абонементы</h2><p>Чистая машина каждый месяц по фиксированной цене.</p></div>
+      <div class="plan-grid">
+        <article class="plan"><h3>Лоск</h3><p class="price">3 450 ₽<small> / мес</small></p><ul><li>2 двухфазные мойки</li><li>Пылесос и влажная уборка салона</li><li>Чернение шин</li><li>Запись за 24 часа</li></ul><a class="btn btn-ghost" href="#booking" data-plan="Абонемент «Лоск»">Оформить</a></article>
+        <article class="plan hot"><span class="badge">Берут чаще всего</span><h3>Сияние</h3><p class="price">6 450 ₽<small> / мес</small></p><ul><li>4 мойки с обновлением гидрофоба</li><li>Химчистка салона раз в квартал</li><li>Скидка 15% на полировку и керамику</li><li>Запись за 2 часа</li></ul><a class="btn" href="#booking" data-plan="Абонемент «Сияние»">Оформить</a></article>
+        <article class="plan"><h3>Космос</h3><p class="price">12 450 ₽<small> / мес</small></p><ul><li>Мойки без ограничений</li><li>Обслуживание керамики раз в полгода</li><li>Забираем и привозим машину</li><li>Персональный мастер</li></ul><a class="btn btn-ghost" href="#booking" data-plan="Абонемент «Космос»">Оформить</a></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="sec" id="booking">
+    <div class="wrap">
+      <div class="sec-head"><h2>Онлайн-запись</h2><p>Отметьте день и время. Администратор перезвонит в течение 15 минут и подтвердит запись.</p></div>
+      <div class="book-box">
+        <div class="contacts">
+          <div><small>Телефон</small><b><a href="tel:+79005552727">+7 (900) 555-27-27</a></b></div>
+          <div><small>Адрес</small><b>Промышленный проезд, 12, бокс 3</b></div>
+          <div><small>Часы работы</small><b>Ежедневно 9:00–22:00</b></div>
+        </div>
+        <form id="form" novalidate>
+          <label class="lbl" for="svc">Услуга</label>
+          <select id="svc"><option>Набор из калькулятора</option><option>Двухфазная мойка</option><option>Полировка кузова</option><option>Керамическое покрытие</option><option>Химчистка салона</option><option>Чистка дисков</option><option>Тонировка стёкол</option><option>Мойка двигателя</option><option>Бронирование плёнкой</option><option>Абонемент «Лоск»</option><option>Абонемент «Сияние»</option><option>Абонемент «Космос»</option><option>Нужна консультация</option></select>
+          <p class="lbl">Дата</p><div class="chips" id="days"></div>
+          <p class="lbl">Время</p><div class="chips" id="times"></div>
+          <div class="fields">
+            <input id="nm" placeholder="Имя" autocomplete="name" aria-label="Имя">
+            <input id="ph" placeholder="Телефон" inputmode="tel" autocomplete="tel" aria-label="Телефон">
+            <input id="car" placeholder="Автомобиль" aria-label="Автомобиль">
+          </div>
+          <textarea id="cm" rows="2" placeholder="Комментарий" aria-label="Комментарий"></textarea>
+          <button class="btn" type="submit">Отправить заявку <svg><use href="#i-arrow"/></svg></button>
+          <p class="form-msg" id="msg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec sec-alt" id="faq">
+    <div class="wrap faq">
+      <div class="sec-head"><h2>Частые вопросы</h2></div>
+      <details><summary>Сколько держится керамика?</summary><p>Два слоя 9H служат до трёх лет при правильном уходе. Даём гарантию и паспорт покрытия.</p></details>
+      <details><summary>Можно оставить машину на ночь?</summary><p>Да, бокс закрытый и охраняется круглосуточно. Для долгих работ это обычная практика.</p></details>
+      <details><summary>Чем ваша мойка отличается от обычной?</summary><p>Бесконтактная пена, ручная мойка в два ведра и сушка воздухом — без щёток и губок, которые оставляют царапины.</p></details>
+      <details><summary>Как оплатить?</summary><p>Картой, наличными или по счёту для юрлиц. Предоплата нужна только для плёнки и керамики.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><b>COSMOS Автомойка</b><p>Профессиональная мойка и уход за вашим автомобилем.</p></div>
+    <div><small>Контакты</small><a href="tel:+79005552727">+7 (900) 555-27-27</a><p>Промышленный проезд, 12, бокс 3</p></div>
+    <div><small>Часы работы</small><p>Ежедневно 9:00–22:00</p></div>
+  </div>
+  <p class="wrap copy">© 2026 COSMOS Автомойка</p>
+</footer>
+
+<a class="fab" href="tel:+79005552727" aria-label="Позвонить"><svg><use href="#i-phone"/></svg></a>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+/* ui.css — custom controls and the static hero (loaded last) */
+
+/* the hero stays still: no foam, no scrub captions, no splash overlay */
+.hero-splash,.foam,.caps{display:none!important}
+
+/* checkbox */
+.opt input{-webkit-appearance:none;appearance:none;flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:7px;border:2px solid rgba(255,255,255,.35);background:transparent;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+.opt input::after{content:"";width:6px;height:11px;margin-top:-2px;border:solid #001018;border-width:0 3px 3px 0;transform:rotate(45deg) scale(0);transition:transform .25s cubic-bezier(.3,1.7,.5,1)}
+.opt input:checked{background:var(--cyan);border-color:var(--cyan)}
+.opt input:checked::after{transform:rotate(45deg) scale(1)}
+.opt:active input{transform:scale(.88)}
+.opt:has(input:checked) b{text-shadow:0 0 14px rgba(0,207,255,.5)}
+
+/* dropdown replaces the native select */
+.dd{position:relative}
+.dd-native{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.dd-btn{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);font:500 14px 'Montserrat',sans-serif;color:var(--white);text-align:left;transition:border-color .2s}
+.dd-btn:hover{border-color:rgba(0,207,255,.5)}
+.dd-btn svg{flex:none;font-size:20px;color:var(--cyan);transition:transform .3s cubic-bezier(.2,.7,.1,1)}
+.dd.open .dd-btn{border-color:var(--cyan)}
+.dd.open .dd-btn svg{transform:rotate(180deg)}
+.dd-list{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 8px);max-height:320px;overflow:auto;padding:6px;border-radius:12px;background:#0b2233;border:1px solid rgba(0,207,255,.3);box-shadow:0 20px 44px rgba(0,0,0,.55);
+  opacity:0;visibility:hidden;transform:translateY(-10px) scale(.98);transform-origin:50% 0;transition:opacity .2s,transform .3s cubic-bezier(.2,.7,.1,1),visibility .2s}
+.dd.open .dd-list{opacity:1;visibility:visible;transform:none}
+.dd-list li{padding:11px 12px;border-radius:8px;cursor:pointer;font-size:13.5px;line-height:1.3;transition:background .15s,padding .2s}
+.dd-list li:hover{background:rgba(0,207,255,.14);padding-left:16px}
+.dd-list li.on{color:var(--cyan);font-weight:700}
+
+/* FAQ opens smoothly */
+:root{interpolate-size:allow-keywords}
+.faq details::details-content{block-size:0;overflow:clip;transition:block-size .4s cubic-bezier(.2,.7,.1,1),content-visibility .4s allow-discrete}
+.faq details[open]::details-content{block-size:auto}
+.faq details p{opacity:0;transform:translateY(-8px);transition:opacity .4s .08s,transform .4s .08s}
+.faq details[open] p{opacity:1;transform:none}
+.faq summary{transition:color .2s}
+.faq summary:hover{color:var(--cyan)}
